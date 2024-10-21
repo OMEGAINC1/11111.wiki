@@ -1,4 +1,4 @@
-Privacy Policy
+
 This privacy policy applies to the Amazing Wallpapers:4K app (hereby referred to as "Application") for mobile devices that was created by OMEGA INC (hereby referred to as "Service Provider") as a Free service. 
 
 
